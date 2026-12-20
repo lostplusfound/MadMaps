@@ -1,3 +1,9 @@
+## Demo
+
+[![Watch the MadMaps Demo](https://img.youtube.com/vi/44wNRz-UDqo/hqdefault.jpg)](https://youtu.be/44wNRz-UDqo)
+
+[Watch the full demo on YouTube](https://youtu.be/44wNRz-UDqo)
+
 # MadMaps
 
 MadMaps is an **Android indoor-navigation prototype with Serverpod map and search reads**.
